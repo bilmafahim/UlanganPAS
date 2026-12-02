@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=4e8c9511-1ae8-4753-b508-12d3ce5c68ed
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <meta
+      property="og:image"
+      content="https://6b06ff2c173d6634dd3255b8--human-body-explorer-978c3c.netlify.app/.netlify/og-image/38e0bac270ebb92ef4142f2fe0bfa2e3.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      HUMAN BODY EXPLORER — Mengenal Sistem Saraf dan Sistem Gerak Manusia
+    </title>
+    <meta
+      name="description"
+      content="Media pembelajaran biologi interaktif tentang sistem saraf dan sistem gerak manusia: materi, gambar anatomi, simulasi gerak sadar, gerak refleks, dan kuis."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ NAVBAR STICKY ============ -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a
+          href="#home"
+          class="logo"
+          aria-label="Human Body Explorer — Kembali ke atas"
+        >
+          <span class="logo-dark">HUMAN BODY</span>
+          <span class="logo-blue">EXPLORER</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#sistem-saraf" class="nav-link">Sistem Saraf</a></li>
+            <li><a href="#sistem-gerak" class="nav-link">Sistem Gerak</a></li>
+            <li><a href="#simulasi" class="nav-link">Simulasi</a></li>
+            <li><a href="#kuis" class="nav-link">Kuis</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO SECTION ============ -->
+      <section class="hero section" id="home" data-nav="home">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="eyebrow">MEDIA PEMBELAJARAN BIOLOGI</p>
+            <h1 class="hero-title">
+              Mengenal Sistem Saraf dan Sistem Gerak Manusia
+            </h1>
+            <p class="hero-desc">
+              Pelajari bagaimana tubuh manusia menerima rangsangan, mengolah
+              informasi di otak dan sumsum tulang belakang, lalu menghasilkan
+              respons gerakan terkoordinasi melalui kerja sama tulang, sendi,
+              dan otot.
+            </p>
+            <div class="hero-actions">
+              <a href="#sistem-saraf" class="btn btn-primary">
+                Mulai belajar
+                <svg
+                  viewBox="0 0 20 20"
+                  width="16"
+                  height="16"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 10h11M11 5l5 5-5 5" />
+                </svg>
+              </a>
+              <a href="#kuis" class="btn btn-ghost">Langsung ke kuis</a>
+            </div>
+            <ul class="hero-stats" aria-label="Ringkasan materi">
+              <li><strong>5</strong><span>Topik Materi</span></li>
+              <li><strong>2</strong><span>Simulasi Gerak</span></li>
+              <li><strong>5</strong><span>Soal Kuis</span></li>
+            </ul>
+          </div>
+
+          <!-- ================= [GANTI FOTO 1: ANATOMI TUBUH] ================= -->
+          <!-- =================    [FOTO: ANATOMI TUBUH]      ================= -->
+          <figure class="illustration-frame hero-figure">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOh_LHPoCUc6Pjw3ZI1xKcEZZB_O9kGxogqMlxpVBuRw&s=10"
+              alt="Ilustrasi Anatomi Tubuh Manusia: Sistem Saraf dan Rangka Gerak"
+              class="img-preview hero-img"
+              loading="lazy"
+            />
+            <figcaption class="figure-caption">
+              Sistem saraf dan persendian bekerja secara sinergis menggerakkan
+              tubuh.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="container"><hr class="divider" /></div>
+
+      <!-- ============ 01 / SISTEM SARAF ============ -->
+      <section class="section" id="sistem-saraf" data-nav="sistem-saraf">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">01 / SISTEM SARAF</p>
+            <h2 class="section-title">Sistem Saraf Manusia</h2>
+            <p class="section-sub">
+              Sistem saraf menerima rangsangan, mengolah informasi, dan mengatur
+              respons tubuh.
+            </p>
+          </header>
+
+          <div class="grid-2">
+            <!-- ================= [GANTI FOTO 2: SISTEM SARAF] ================= -->
+            <!-- ================= [FOTO: SISTEM SARAF MANUSIA] ================= -->
+            <figure class="illustration-frame">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUvrEZDC0SNL6TwzrL7m9yDn9qBo24rJThvkhDK2SN1A&s=10"
+                alt="Poster Diagram Sistem Saraf Manusia: Sistem Saraf Pusat dan Sistem Saraf Tepi"
+                class="img-preview"
+                loading="lazy"
+              />
+              <figcaption class="figure-caption">
+                Diagram sistem saraf pusat (SSP) dan sistem saraf tepi (SST)
+                yang menjangkau seluruh tubuh.
+              </figcaption>
+            </figure>
+
+            <!-- Kartu Solid: Bagian Sistem Saraf -->
+            <article class="card">
+              <h3 class="card-title">Bagian Sistem Saraf</h3>
+              <div class="info-group">
+                <h4 class="info-heading">
+                  <span class="badge">1</span> Sistem Saraf Pusat (SSP)
+                </h4>
+                <ul class="info-list">
+                  <li>
+                    <strong>Otak:</strong> Pusat kendali utama yang menerima
+                    rangsangan, mengolah informasi pikiran dan ingatan, serta
+                    mengatur aktivitas tubuh.
+                  </li>
+                  <li>
+                    <strong>Sumsum tulang belakang:</strong> Saluran saraf utama
+                    penghubung otak dengan tubuh, sekaligus pusat kendali gerak
+                    refleks spontan.
+                  </li>
+                </ul>
+              </div>
+              <div class="info-group">
+                <h4 class="info-heading">
+                  <span class="badge">2</span> Sistem Saraf Tepi (SST)
+                </h4>
+                <ul class="info-list">
+                  <li>
+                    <strong>Saraf sensorik (aferen):</strong> Menghantarkan
+                    impuls rangsangan dari panca indra atau reseptor menuju
+                    sistem saraf pusat.
+                  </li>
+                  <li>
+                    <strong>Saraf motorik (eferen):</strong> Menghantarkan
+                    impuls perintah dari sistem saraf pusat menuju efektor (otot
+                    atau kelenjar).
+                  </li>
+                </ul>
+              </div>
+              <p class="card-note">
+                <strong>Prinsip Kunci:</strong> SSP berperan sebagai
+                <em>"pusat komando"</em>, sedangkan SST berfungsi sebagai
+                <em>"jaringan kabel komunikasi"</em> yang menghubungkan seluruh
+                organ dengan pusat komando.
+              </p>
+            </article>
+          </div>
+
+          <!-- Kartu Lebar Penuh: Neuron -->
+          <article class="card card-wide">
+            <h3 class="card-title">Neuron</h3>
+            <p class="card-text">
+              Neuron atau sel saraf adalah unit fungsional terkecil dalam sistem
+              saraf yang bertugas menerima, menghantarkan, dan memproses impuls
+              listrik. Miliaran neuron saling terhubung melalui celah sinapsis
+              untuk membentuk jaringan komunikasi tubuh yang sangat cepat dan
+              presisi.
+            </p>
+
+            <div class="neuron-visual">
+              <img
+                src="https://img.tempo.co/indonesiana/images/all/2021/02/19/f202102191059494.jpg"
+                alt="Struktur Sel Saraf (Neuron): Dendrit, Badan Sel, dan Akson"
+                style="
+                  width: 100%;
+                  max-height: 300px;
+                  object-fit: contain;
+                  display: block;
+                  margin: 0 auto;
+                  border-radius: 8px;
+                "
+                loading="lazy"
+              />
+            </div>
+
+            <div class="neuron-parts">
+              <div class="neuron-part">
+                <span class="dot" style="--dot: #2563eb"></span>
+                <h4>Dendrit</h4>
+                <p>
+                  Serabut bercabang pendek yang berfungsi menerima rangsangan
+                  atau sinyal dari sel lain atau reseptor menuju badan sel.
+                </p>
+              </div>
+              <div class="neuron-part">
+                <span class="dot" style="--dot: #0284c7"></span>
+                <h4>Badan sel</h4>
+                <p>
+                  Bagian terbesar neuron yang mengandung sitoplasma dan inti sel
+                  (nukleus), bertugas mengendalikan seluruh metabolisme sel
+                  saraf.
+                </p>
+              </div>
+              <div class="neuron-part">
+                <span class="dot" style="--dot: #16a34a"></span>
+                <h4>Akson (Neurit)</h4>
+                <p>
+                  Serabut panjang yang menghantarkan impuls menjauhi badan sel
+                  menuju neuron berikutnya atau ke otot efektor.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="container"><hr class="divider" /></div>
+
+      <!-- ============ 02 / SISTEM GERAK ============ -->
+      <section class="section" id="sistem-gerak" data-nav="sistem-gerak">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">02 / SISTEM GERAK</p>
+            <h2 class="section-title">Sistem Gerak Manusia</h2>
+            <p class="section-sub">
+              Sistem gerak terdiri dari tulang, sendi, dan otot yang bekerja
+              sama menghasilkan gerakan.
+            </p>
+          </header>
+
+          <!-- Grid 3 Kolom Kartu Bergambar -->
+          <div class="grid-3">
+            <!-- Kartu 1: Tulang -->
+            <!-- ================= [GANTI FOTO 3: TULANG / RANGKA] ================= -->
+            <article class="card card-media">
+              <div class="media-frame">
+                <img
+                  src="https://cdn-web-2.ruangguru.com/landing-pages/assets/d63e004b-4c68-4fa7-ab32-86546240a7b7.png"
+                  alt="Ilustrasi Rangka dan Tulang Manusia"
+                  class="card-img"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.classList.remove('hidden-fallback');
+                  "
+                />
+                <div class="img-fallback-box hidden-fallback">
+                  <div class="fallback-icon">
+                    <svg
+                      width="36"
+                      height="36"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <circle cx="8.5" cy="8.5" r="1.5" />
+                      <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                  </div>
+                  <p class="fallback-title">Slot Foto 3: Tulang / Rangka</p>
+                  <span class="fallback-code">img/tulang.png</span>
+                </div>
+              </div>
+              <h3 class="card-title">Tulang</h3>
+              <p class="card-text">
+                Tulang disebut sebagai <strong>alat gerak pasif</strong> karena
+                tidak dapat melakukan gerakan sendiri tanpa bantuan kontraksi
+                otot. Tulang berfungsi membentuk postur, melindungi organ vital
+                (otak, jantung, paru-paru), dan menjadi tempat melekatnya otot
+                rangka.
+              </p>
+            </article>
+
+            <!-- Kartu 2: Sendi -->
+            <!-- ================= [GANTI FOTO 4: SENDI] ================= -->
+            <article class="card card-media">
+              <div class="media-frame">
+                <!-- TARUH / GANTI DI BAGIAN IMG INI -->
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScKEJFiyyBZwo31PW6WuRZHPXHbel6adK5Id57D34l6Q&s=10"
+                  alt="Diagram Struktur Sendi Sinovial"
+                  class="card-img"
+                  loading="lazy"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.classList.remove('hidden-fallback');
+                  "
+                />
+                <!-- Biarkan bagian fallback di bawah ini tetap ada -->
+                <div class="img-fallback-box hidden-fallback">
+                  <div class="fallback-icon">
+                    <svg
+                      width="36"
+                      height="36"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <circle cx="8.5" cy="8.5" r="1.5" />
+                      <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                  </div>
+                  <p class="fallback-title">Slot Foto 4: Sendi Sinovial</p>
+                  <span class="fallback-code">img/sendi.png</span>
+                </div>
+              </div>
+              <h3 class="card-title">Sendi</h3>
+              <p class="card-text">
+                Sendi adalah
+                <strong>penghubung antartulang</strong> (artikulasi) yang
+                memungkinkan tubuh melakukan berbagai poros gerakan. Bantalan
+                tulang rawan (kartilago) dan cairan pelumas sinovial menjaga
+                pergerakan tetap licin serta meredam gesekan benturan.
+              </p>
+            </article>
+
+            <!-- Kartu 3: Otot -->
+            <!-- ================= [GANTI FOTO 5: OTOT] ================= -->
+            <article class="card card-media">
+              <div class="media-frame">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSD2N4DRk8cM6htikqcdh4lD9bU6ATDAJyTisgt9clfw&s=10"
+                  alt="Ilustrasi Anatomi Sistem Otot Manusia"
+                  class="card-img"
+                  loading="lazy"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.classList.remove('hidden-fallback');
+                  "
+                />
+                <div class="img-fallback-box hidden-fallback">
+                  <div class="fallback-icon">
+                    <svg
+                      width="36"
+                      height="36"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <circle cx="8.5" cy="8.5" r="1.5" />
+                      <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                  </div>
+                  <p class="fallback-title">Slot Foto 5: Sistem Otot</p>
+                  <span class="fallback-code">img/otot.png</span>
+                </div>
+              </div>
+              <h3 class="card-title">Otot</h3>
+              <p class="card-text">
+                Otot adalah <strong>alat gerak aktif</strong> karena memiliki
+                kemampuan berkontraksi (memendek dan menebal) serta berelaksasi.
+                Tenaga tarikan otot disalurkan ke tulang melalui jaringan ikat
+                kuat yang disebut <strong>tendon</strong>, sehingga tulang dapat
+                terangkat.
+              </p>
+            </article>
+          </div>
+
+          <!-- Grid 2 Kolom Informasi di Bawahnya -->
+          <div class="grid-2 grid-2-info">
+            <!-- Kiri: Jenis Sendi -->
+            <article class="card">
+              <h3 class="card-title">Jenis Sendi Berdasarkan Gerak</h3>
+              <ul class="joint-list">
+                <li>
+                  <span class="joint-chip chip-gray">Sinartrosis</span>
+                  <div>
+                    <strong>Sendi mati (tidak dapat digerakkan).</strong>
+                    Contohnya adalah persendian antartulang tengkorak (sutura).
+                  </div>
+                </li>
+                <li>
+                  <span class="joint-chip chip-amber">Amfiartrosis</span>
+                  <div>
+                    <strong>Sendi kaku (bergerak terbatas).</strong> Contohnya
+                    persendian antarruas tulang belakang dan tulang rusuk ke
+                    dada.
+                  </div>
+                </li>
+                <li>
+                  <span class="joint-chip chip-green">Diartrosis</span>
+                  <div>
+                    <strong>Sendi gerak (bergerak bebas).</strong> Contohnya
+                    sendi engsel pada siku, sendi peluru pada bahu/pinggul, dan
+                    sendi putar pada leher.
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Kanan: Contoh Gerakan Siku -->
+            <article class="card">
+              <h3 class="card-title">Contoh Gerakan Siku</h3>
+              <p class="card-text">
+                Otot bisep dan trisep bekerja secara
+                <strong>antagonis</strong> (berlawanan arah). Agar anggota gerak
+                dapat bergerak bolak-balik, kontraksi salah satu otot selalu
+                diiringi relaksasi otot pasangannya:
+              </p>
+              <div class="elbow-compare">
+                <div class="elbow-state">
+                  <span class="state-label">Siku ditekuk (Fleksi)</span>
+                  <p>
+                    <strong class="txt-blue">Otot bisep</strong> berkontraksi
+                    (memendek), sementara
+                    <strong>otot trisep</strong> berelaksasi &#8594; lengan
+                    bawah terangkat mendekati bahu.
+                  </p>
+                </div>
+                <div class="elbow-state">
+                  <span class="state-label">Siku diluruskan (Ekstensi)</span>
+                  <p>
+                    <strong class="txt-blue">Otot trisep</strong> berkontraksi
+                    (memendek), sementara
+                    <strong>otot bisep</strong> berelaksasi &#8594; lengan bawah
+                    kembali lurus ke bawah.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><hr class="divider" /></div>
+
+      <!-- ============ 03 / SIMULASI ============ -->
+      <section class="section" id="simulasi" data-nav="simulasi">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">03 / SIMULASI</p>
+            <h2 class="section-title">Alur Gerak Sadar</h2>
+            <p class="section-sub">
+              Contoh sederhana proses ketika seseorang memutuskan untuk
+              mengangkat tangan.
+            </p>
+          </header>
+
+          <!-- Kotak Besar Bergaris Putus-putus (SLOT FOTO 6) -->
+          <!-- ================= [GANTI FOTO 6: SIMULASI ALUR GERAK SADAR] ================= -->
+          <figure class="illustration-frame sim-frame" id="simFrame">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeBNaARk1-IZmkl7QA4P-lYpWvBRVtdVlChWWvgV8wTA&s=10"
+              alt="Ilustrasi Alur Sinyal Gerak Sadar: Reseptor Mata, Otak, Saraf Motorik, dan Otot"
+              class="img-preview"
+              loading="lazy"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.classList.remove('hidden-fallback');
+              "
+            />
+            <div class="img-fallback-box hidden-fallback">
+              <div class="fallback-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <p class="fallback-title">Slot Foto 6: Simulasi Gerak Sadar</p>
+              <span class="fallback-code">img/Gerak Sadar.jpg</span>
+              <span class="fallback-note"
+                >Letakkan file foto Anda di folder <code>img/</code></span
+              >
+            </div>
+            <figcaption class="figure-caption">
+              Alur impuls gerak sadar: Reseptor mata &#8594; Otak &#8594; Saraf
+              motorik &#8594; Kontraksi otot bisep &#8594; Tangan terangkat.
+            </figcaption>
+          </figure>
+
+          <!-- 4 Kartu Langkah Horizontal -->
+          <ol class="steps" id="simSteps">
+            <li class="step-card" data-step="1">
+              <span class="step-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.04z"
+                  />
+                  <path
+                    d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.04z"
+                  />
+                </svg>
+              </span>
+              <h3>1. Otak</h3>
+              <p>Merencanakan gerakan</p>
+            </li>
+
+            <li class="step-card" data-step="2">
+              <span class="step-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+              <h3>2. Saraf motorik</h3>
+              <p>Mengirim perintah</p>
+            </li>
+
+            <li class="step-card" data-step="3">
+              <span class="step-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4 15c2-6 6-9 10-9 2 0 3 1 3 3-2 0-3 1-3 3 3 0 6 1 6 4 0 2-2 3-5 3H8c-2 0-4-1-4-4z"
+                  />
+                </svg>
+              </span>
+              <h3>3. Otot</h3>
+              <p>Berkontraksi</p>
+            </li>
+
+            <li class="step-card" data-step="4">
+              <span class="step-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
+                  <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2" />
+                  <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8" />
+                  <path
+                    d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"
+                  />
+                </svg>
+              </span>
+              <h3>4. Gerakan</h3>
+              <p>Tangan terangkat</p>
+            </li>
+          </ol>
+
+          <!-- Garis Progress Simulasi -->
+          <div class="sim-progress" aria-hidden="true">
+            <span id="simProgressBar"></span>
+          </div>
+
+          <!-- Tombol Kontrol & Teks Petunjuk -->
+          <div class="sim-controls">
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="simStart">
+                <svg
+                  viewBox="0 0 20 20"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                  fill="currentColor"
+                >
+                  <path d="M6 4l10 6-10 6z" />
+                </svg>
+                Mulai simulasi
+              </button>
+              <button type="button" class="btn btn-secondary" id="simReset">
+                <svg
+                  viewBox="0 0 20 20"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 10a6 6 0 1 0 2-4.5M4 3v4h4" />
+                </svg>
+                Ulangi
+              </button>
+            </div>
+            <p class="sim-hint" id="simHint" aria-live="polite">
+              Tekan mulai untuk melihat urutan proses.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><hr class="divider" /></div>
+
+      <!-- ============ 04 / GERAK REFLEKS ============ -->
+      <section class="section" id="gerak-refleks" data-nav="simulasi">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">04 / GERAK REFLEKS</p>
+            <h2 class="section-title">Bagaimana Gerak Refleks Terjadi?</h2>
+            <p class="section-sub">
+              Gerak refleks merupakan respons cepat dan otomatis terhadap
+              rangsangan.
+            </p>
+          </header>
+
+          <div class="grid-2">
+            <!-- ================= [GANTI FOTO 7: GERAK REFLEKS] ================= -->
+            <figure class="illustration-frame">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgq_dgx4H7E-b0XCH0IN5n_shvqzgPFz38HmSJFzctXg&s=10"
+                alt="Ilustrasi Lengkung Refleks: Tangan Menyentuh Panci Panas"
+                class="img-preview"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.classList.remove('hidden-fallback');
+                "
+              />
+              <div class="img-fallback-box hidden-fallback">
+                <div class="fallback-icon">
+                  <svg
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                </div>
+                <p class="fallback-title">
+                  Slot Foto 7: Lengkung Gerak Refleks
+                </p>
+                <span class="fallback-code">img/gerak-refleks.png</span>
+                <span class="fallback-note"
+                  >Letakkan file foto Anda di folder <code>img/</code></span
+                >
+              </div>
+              <figcaption class="figure-caption">
+                Lengkung refleks: Impuls dibelokkan langsung di sumsum tulang
+                belakang tanpa menunggu analisis otak.
+              </figcaption>
+            </figure>
+
+            <!-- Kartu Solid: Urutan Lengkung Refleks -->
+            <article class="card">
+              <h3 class="card-title">Urutan Lengkung Refleks</h3>
+              <ol class="reflex-list">
+                <li>
+                  <span class="num">1</span>
+                  <div>
+                    <strong>Reseptor:</strong> Indra (misal ujung saraf penerima
+                    panas/nyeri pada kulit) mendeteksi rangsangan berbahaya.
+                  </div>
+                </li>
+                <li>
+                  <span class="num">2</span>
+                  <div>
+                    <strong>Neuron sensorik:</strong> Membawa impuls listrik
+                    rangsangan menuju sistem saraf pusat secepat kilat.
+                  </div>
+                </li>
+                <li>
+                  <span class="num">3</span>
+                  <div>
+                    <strong>Sumsum tulang belakang:</strong> Bertindak sebagai
+                    pusat integrasi cepat; interneuron membelokkan sinyal
+                    langsung ke neuron motorik tanpa menunggu instruksi dari
+                    otak.
+                  </div>
+                </li>
+                <li>
+                  <span class="num">4</span>
+                  <div>
+                    <strong>Neuron motorik:</strong> Menghantarkan perintah
+                    tanggapan segera ke organ efektor.
+                  </div>
+                </li>
+                <li>
+                  <span class="num">5</span>
+                  <div>
+                    <strong>Otot (Efektor):</strong> Berkontraksi seketika untuk
+                    menarik anggota tubuh menjauh dari sumber bahaya.
+                  </div>
+                </li>
+              </ol>
+              <p class="card-note">
+                <strong>Contoh Kasus Nyata:</strong> Saat ujung jari menyentuh
+                wajan atau teko mendidih, tangan secara otomatis tersentak
+                ditarik dalam sepersekian detik. Rasa panas menyengat baru
+                disadari di otak sesaat setelah gerakan refleks tersebut selesai
+                dilakukan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><hr class="divider" /></div>
+
+      <!-- ============ 05 / KUIS ============ -->
+      <section class="section" id="kuis" data-nav="kuis">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">05 / KUIS</p>
+            <h2 class="section-title">Uji Pemahamanmu</h2>
+            <p class="section-sub">
+              Jawab lima pertanyaan singkat tentang sistem saraf dan sistem
+              gerak.
+            </p>
+          </header>
+
+          <!-- Kartu Kuis Interaktif -->
+          <div class="card quiz-card" id="quizCard">
+            <div class="quiz-body" id="quizBody">
+              <div class="quiz-top">
+                <p class="quiz-progress-label" id="quizProgress">
+                  PERTANYAAN 1 / 5
+                </p>
+                <div class="quiz-dots" id="quizDots" aria-hidden="true"></div>
+              </div>
+              <h3 class="quiz-question" id="quizQuestion">
+                Bagian sistem saraf pusat yang mengolah informasi adalah...
+              </h3>
+              <div
+                class="quiz-options"
+                id="quizOptions"
+                role="group"
+                aria-label="Pilihan jawaban"
+              >
+                <button type="button" class="quiz-option">A. Otak</button>
+                <button type="button" class="quiz-option">B. Tendon</button>
+                <button type="button" class="quiz-option">
+                  C. Tulang rawan
+                </button>
+                <button type="button" class="quiz-option">D. Kulit</button>
+              </div>
+              <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+              <button
+                type="button"
+                class="btn btn-primary quiz-next"
+                id="quizNext"
+                hidden
+              >
+                Soal berikutnya
+              </button>
+            </div>
+
+            <!-- Tampilan Skor Akhir -->
+            <div class="quiz-result" id="quizResult" hidden>
+              <p class="quiz-progress-label">HASIL AKHIR KUIS</p>
+              <div class="score-ring" id="scoreRing" style="--pct: 0">
+                <span id="scoreValue">0 / 5</span>
+              </div>
+              <h3 class="quiz-question" id="scoreTitle">Kerja bagus!</h3>
+              <p class="card-text" id="scoreMessage">
+                Kamu telah menyelesaikan seluruh soal kuis.
+              </p>
+              <button type="button" class="btn btn-primary" id="quizRestart">
+                Ulangi kuis
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER MINIMALIS ============ -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-brand">Human Body Explorer</span>
+        <span>Media Pembelajaran • Sistem Saraf dan Sistem Gerak</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+<script
+  async
+  src="/.netlify/scripts/ar"
+  data-netlify-deploy-id="6b06ff2c173d6634dd3255b8"
+  data-netlify-site-id="4e8c9511-1ae8-4753-b508-12d3ce5c68ed"
+  data-agent-runner-id="6b06f2d97eb283a25716451a"
+></script>
+<script
+  async
+  src="/.netlify/scripts/hud?variant=public"
+  data-nf-variant="public"
+  data-netlify-site-id="4e8c9511-1ae8-4753-b508-12d3ce5c68ed"
+  data-app-host="app.netlify.com"
+  data-account-tier="free"
+></script>

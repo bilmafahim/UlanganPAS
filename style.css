@@ -1,0 +1,1220 @@
+/* =========================================================
+   HUMAN BODY EXPLORER — style.css
+   Media Pembelajaran Biologi: Sistem Saraf & Sistem Gerak Manusia
+   ========================================================= */
+
+/* ---------- 1. Design Tokens ---------- */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --bg-card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --subtle: #94a3b8;
+  --border: #e2e8f0;
+  --border-dashed: #cbd5e1;
+
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-soft: #eff6ff;
+  --primary-ring: rgba(37, 99, 235, 0.18);
+
+  --secondary: #64748b;
+  --secondary-dark: #475569;
+  --secondary-soft: #f1f5f9;
+
+  --correct-bg: #dcfce7;
+  --correct: #16a34a;
+  --correct-border: #86efac;
+
+  --wrong-bg: #fee2e2;
+  --wrong: #dc2626;
+  --wrong-border: #fca5a5;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-blue: 0 10px 25px -5px rgba(37, 99, 235, 0.35);
+
+  --nav-h: 68px;
+  --container: 1140px;
+  --font: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- 2. Reset & Dasar ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: var(--bg);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- 3. Wadah & Pembagi Layar ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.section {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+/* ---------- 4. Tipografi & Kepala Bagian ---------- */
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--primary);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.section-head {
+  margin-bottom: 2.5rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.6rem;
+}
+
+.section-sub {
+  font-size: 1.0625rem;
+  color: var(--muted);
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+/* ---------- 5. Navbar Sticky ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: var(--nav-h);
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow 0.2s ease;
+}
+
+.navbar.scrolled {
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.logo-dark {
+  color: #000000;
+}
+
+.logo-blue {
+  color: var(--primary);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--muted);
+  border-radius: var(--radius-sm);
+  transition: color 0.18s ease, background-color 0.18s ease;
+}
+
+.nav-link:hover {
+  color: var(--text);
+  background-color: var(--bg-soft);
+}
+
+.nav-link.active {
+  color: var(--primary);
+  background-color: var(--primary-soft);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+}
+
+.nav-toggle span {
+  width: 20px;
+  height: 2px;
+  background-color: var(--text);
+  margin: 2.5px 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* ---------- 6. Tombol (Buttons) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s var(--ease);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  box-shadow: var(--shadow-blue);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-soft);
+  color: var(--secondary-dark);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background-color: #e2e8f0;
+  color: var(--text);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost:hover {
+  background-color: var(--bg-soft);
+  color: var(--text);
+  border-color: #cbd5e1;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ---------- 7. Kartu & Bingkai Ilustrasi ---------- */
+/* Kartu materi teks: garis tepi solid tipis */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.card-wide {
+  margin-top: 1.75rem;
+}
+
+/* Bingkai wadah foto/ilustrasi: garis tepi putus-putus */
+.illustration-frame,
+.media-frame {
+  background-color: var(--bg-soft);
+  border: 1px dashed var(--border-dashed);
+  border-radius: var(--radius);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.figure-caption {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 0.75rem;
+  line-height: 1.45;
+}
+
+/* ---------- 8. Pengaturan Gambar Khusus & Fallback ---------- */
+/* Class utama gambar agar proporsional dan tidak terpotong */
+.img-preview {
+  width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+  transition: transform 0.25s ease;
+}
+
+.hero-img {
+  max-height: 460px;
+}
+
+.card-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+}
+
+.simulasi-img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+}
+
+.illustration-frame:hover .img-preview,
+.media-frame:hover .card-img,
+.sim-frame:hover .simulasi-img {
+  transform: scale(1.015);
+}
+
+/* Fallback box jika file gambar lokal belum dimasukkan */
+.hidden-fallback {
+  display: none !important;
+}
+
+.img-fallback-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 240px;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.img-fallback-box .fallback-icon {
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.img-fallback-box .fallback-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 0.25rem;
+}
+
+.img-fallback-box .fallback-code {
+  display: inline-block;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 0.2rem 0.65rem;
+  border-radius: 6px;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.8125rem;
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+
+.img-fallback-box .fallback-note {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* ---------- 9. Tata Letak Grid ---------- */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.grid-2-info {
+  margin-top: 1.75rem;
+}
+
+/* ---------- 10. Hero Section ---------- */
+.hero {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text);
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+
+.hero-desc {
+  font-size: 1.125rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.hero-stats li {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-stats strong {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.1;
+}
+
+.hero-stats span {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.hero-figure {
+  width: 100%;
+  min-height: 380px;
+}
+
+/* ---------- 11. Bagian 01: Sistem Saraf ---------- */
+.info-group {
+  margin-bottom: 1.25rem;
+}
+
+.info-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  background-color: var(--primary);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.info-list {
+  padding-left: 2rem;
+  list-style: disc;
+}
+
+.info-list li {
+  font-size: 0.9375rem;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+  line-height: 1.55;
+}
+
+.card-note {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1.1rem;
+  background-color: var(--primary-soft);
+  border-left: 4px solid var(--primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.875rem;
+  color: var(--text);
+  line-height: 1.55;
+}
+
+/* Neuron visual helper */
+.neuron-visual {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.neuron-svg {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+}
+
+.neuron-label {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--primary);
+}
+
+.neuron-parts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.neuron-part {
+  background-color: var(--bg-soft);
+  padding: 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.neuron-part .dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--dot, var(--primary));
+  margin-bottom: 0.5rem;
+}
+
+.neuron-part h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.35rem;
+}
+
+.neuron-part p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ---------- 12. Bagian 02: Sistem Gerak ---------- */
+.card-media {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-media .media-frame {
+  margin-bottom: 1.25rem;
+  min-height: 220px;
+}
+
+.joint-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.joint-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.joint-chip {
+  flex-shrink: 0;
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  margin-top: 0.1rem;
+}
+
+.chip-gray {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.chip-amber {
+  background-color: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+.chip-green {
+  background-color: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.elbow-compare {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.elbow-state {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-sm);
+}
+
+.state-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.txt-blue {
+  color: var(--primary);
+}
+
+/* ---------- 13. Bagian 03: Simulasi Alur Gerak Sadar ---------- */
+.sim-frame {
+  width: 100%;
+  min-height: 320px;
+  margin-bottom: 2rem;
+  background-color: #ffffff;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.step-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1rem;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s var(--ease);
+  box-shadow: var(--shadow-sm);
+}
+
+.step-card .step-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: var(--bg-soft);
+  color: var(--secondary);
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.step-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+  transition: color 0.3s ease;
+}
+
+.step-card p {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Efek nyala bergantian saat simulasi berlangsung */
+.step-card.active {
+  border-color: var(--primary);
+  background-color: var(--primary-soft);
+  box-shadow: 0 0 0 3px var(--primary-ring), var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.step-card.active .step-icon {
+  background-color: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+  transform: scale(1.08);
+}
+
+.step-card.active h3 {
+  color: var(--primary-dark);
+}
+
+.step-card.done {
+  border-color: #bbf7d0;
+  background-color: #f0fdf4;
+}
+
+.step-card.done .step-icon {
+  background-color: var(--correct-bg);
+  color: var(--correct);
+  border-color: var(--correct-border);
+}
+
+.sim-progress {
+  width: 100%;
+  height: 5px;
+  background-color: var(--border);
+  border-radius: var(--radius-full);
+  margin-bottom: 1.75rem;
+  overflow: hidden;
+}
+
+.sim-progress span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background-color: var(--primary);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.sim-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.btn-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.sim-hint {
+  font-size: 0.95rem;
+  color: var(--muted);
+  max-width: 640px;
+  min-height: 1.6em;
+  line-height: 1.5;
+}
+
+.sim-hint strong {
+  color: var(--text);
+}
+
+/* ---------- 14. Bagian 04: Gerak Refleks ---------- */
+.reflex-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.reflex-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.reflex-list .num {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-top: 0.1rem;
+}
+
+/* ---------- 15. Bagian 05: Kuis Interaktif ---------- */
+.quiz-card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2.25rem;
+}
+
+.quiz-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.quiz-progress-label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+
+.quiz-dots {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.quiz-dots span {
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-full);
+  background-color: var(--border);
+  transition: all 0.25s ease;
+}
+
+.quiz-dots span.current {
+  background-color: var(--primary);
+  transform: scale(1.2);
+}
+
+.quiz-dots span.correct {
+  background-color: var(--correct);
+}
+
+.quiz-dots span.wrong {
+  background-color: var(--wrong);
+}
+
+.quiz-question {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background-color: var(--bg-soft);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--primary);
+  background-color: var(--primary-soft);
+  transform: translateX(3px);
+}
+
+/* Validasi warna otomatis: hijau lembut jika benar, merah lembut jika salah */
+.quiz-option.correct {
+  background-color: var(--correct-bg) !important;
+  color: var(--correct) !important;
+  border-color: var(--correct-border) !important;
+  font-weight: 700;
+}
+
+.quiz-option.wrong {
+  background-color: var(--wrong-bg) !important;
+  color: var(--wrong) !important;
+  border-color: var(--wrong-border) !important;
+  font-weight: 700;
+}
+
+.quiz-option.dimmed {
+  opacity: 0.45;
+}
+
+.quiz-option .mark {
+  font-weight: 800;
+  font-size: 1.15rem;
+}
+
+.quiz-feedback {
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.925rem;
+  line-height: 1.55;
+  margin-bottom: 1.5rem;
+  display: none;
+}
+
+.quiz-feedback.is-correct {
+  display: block;
+  background-color: var(--correct-bg);
+  border: 1px solid var(--correct-border);
+  color: #14532d;
+}
+
+.quiz-feedback.is-wrong {
+  display: block;
+  background-color: var(--wrong-bg);
+  border: 1px solid var(--wrong-border);
+  color: #7f1d1d;
+}
+
+.quiz-next {
+  width: 100%;
+}
+
+/* Tampilan skor akhir */
+.quiz-result {
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.score-ring {
+  width: 130px;
+  height: 130px;
+  border-radius: var(--radius-full);
+  margin: 1.5rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  background: conic-gradient(var(--primary) calc(var(--pct, 0) * 1%), #e2e8f0 0);
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+
+.score-ring::before {
+  content: "";
+  position: absolute;
+  width: 106px;
+  height: 106px;
+  border-radius: var(--radius-full);
+  background-color: #ffffff;
+}
+
+.score-ring span {
+  position: relative;
+  z-index: 1;
+}
+
+.quiz-result .quiz-question {
+  margin-bottom: 0.5rem;
+}
+
+.quiz-result .card-text {
+  margin-bottom: 1.75rem;
+}
+
+.quiz-result .btn {
+  min-width: 160px;
+}
+
+/* ---------- 16. Footer Minimalis ---------- */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  background-color: var(--bg);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.footer-brand {
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* ---------- 17. Animasi Muncul & Transisi Halus ---------- */
+.fade-in {
+  animation: fadeIn 0.35s var(--ease) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 18. Desain Responsif (Mobile & Tablet) ---------- */
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .neuron-parts {
+    grid-template-columns: 1fr;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar-inner {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(var(--nav-h) + 1px);
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem 1.5rem;
+    gap: 0.35rem;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+    display: none;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+  }
+
+  .hero-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-row {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-row .btn {
+    width: 100%;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .quiz-card {
+    padding: 1.5rem;
+  }
+}
